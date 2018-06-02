@@ -9,7 +9,13 @@ Is there a relationship between:
  - obesity and income
  - obesity and physical activity
  - obesity and ages
- - obesity and income
+ - obesity and education
+ - physical activity and income
+ - physical activity and ages
+ - physical activity and education
+ - nutrition and income
+ - nutrition and physical activity
+ - nutrition and education
 
 Data Source Links: 
 - https://catalog.data.gov/dataset/nutrition-physical-activity-and-obesity-behavioral-risk-factor-surveillance-system-f645f
