@@ -24,6 +24,6 @@ Data Source Links:
 
 Team Members:
 * Aaron Liu - Git Hub
-* Alisha Pandhi - 
-* Monica James - 
-* Sandhya Govindaraju - 
+* Alisha Pandhi - TBD
+* Monica James - TBD
+* Sandhya Govindaraju - TBD 
