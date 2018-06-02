@@ -16,7 +16,14 @@ Is there a relationship between:
  - nutrition and income
  - nutrition and physical activity
  - nutrition and education
+ - nutrition and obesity
 
 Data Source Links: 
 - https://catalog.data.gov/dataset/nutrition-physical-activity-and-obesity-behavioral-risk-factor-surveillance-system-f645f
 - https://www.cdc.gov/brfss/
+
+Team Members:
+* Aaron Liu - Git Hub
+* Alisha Pandhi - 
+* Monica James - 
+* Sandhya Govindaraju - 
