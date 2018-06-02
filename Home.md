@@ -1,0 +1,16 @@
+Welcome to the DataViz-Project1 wiki!
+
+Project Title: How Texas Compares to the Nation in Nutrition, Physical Activity, and Obesity
+
+Project Description: We are looking to analyze responses to the Behavior Risk Factor Surveillance System (BRFS) for the US and see how Texas compares to the nation.
+
+Research Questions to Answer:
+Is there a relationship between: 
+ - obesity and income
+ - obesity and physical activity
+ - obesity and ages
+ - obesity and income
+
+Data Source Links: 
+- https://catalog.data.gov/dataset/nutrition-physical-activity-and-obesity-behavioral-risk-factor-surveillance-system-f645f
+- https://www.cdc.gov/brfss/
