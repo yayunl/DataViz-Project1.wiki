@@ -14,6 +14,7 @@ Is there a relationship between:
  - physical activity and ages
  - physical activity and education
  - nutrition and income
+ - geo-location and physical activity
  - nutrition and physical activity
  - nutrition and education
  - nutrition and obesity
