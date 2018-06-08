@@ -7,6 +7,8 @@
 
 
 ### How to Use the API?
+[Instructions](https://www.bls.gov/developers/api_signature_v2.htm)   
+
 
 **Single Series**   
 Use this signature to retrieve data for a single time series for the past three years. Be sure to include the specific series ID at the end of the URL. Parameters are optional.:     
