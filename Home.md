@@ -2,7 +2,7 @@ Welcome to the DataViz-Project1 wiki!
 
 **Project Title**: Drug mortality and socio-economic conditions in Connecticut
 
-**Project Description**: We are looking to analyze how drug use among different demographics impact mortality rates in Connecticut
+**Project Description**: We are looking to analyze how narcotics overdose among different demographics impact mortality rates in Connecticut
 
 **Research Questions to Answer**:
 Is there a relationship between: 
