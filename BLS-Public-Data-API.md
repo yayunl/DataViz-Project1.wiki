@@ -2,6 +2,10 @@
 
 [Quarterly Census of Employment and Wages](https://data.bls.gov/cgi-bin/surveymost)
 
+### Quick view of the local area unemployment stats   
+[Output](https://data.bls.gov/cgi-bin/surveymost)   
+
+
 ### How to Use the API?
 
 **Single Series**   
