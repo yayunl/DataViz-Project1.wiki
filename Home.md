@@ -11,7 +11,7 @@ Is there a relationship between:
  - drug-induced mortality rates and education
  - drug-induced mortality rates and gender
  - drug-induced mortality rates and geo-location (counties)
- - drug-induced mortality rates and unemployment
+ - drug-induced mortality rates and unemployment rates
  - drug-induced mortality rates and barriers to medical treatment 
 
 
