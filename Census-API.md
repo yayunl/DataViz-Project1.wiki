@@ -9,4 +9,4 @@ The QWI are a set of 32 economic indicators including employment, job creation/d
 api.census.gov/data/timeseries/qwi/sa?get=Emp&for=county:198&in=state:02&year=2012&quarter=1&sex=1&sex=2&agegrp=A02&agegrp=A07&ownercode=A05&firmsize=1&seasonadj=U&industry=11&key=[userkey]
 
 * Select the desired Geography codes as a “predicate”. If selecting a substate geography, use “&in”, if selecting state-level data, use “&for”.  Geographies can be states, counties, metropolitan/micropolitan areas (i.e. CBSAs that are within state) or Workforce Investment Board areas (WIB) codes. For the latter two areas, substitute “metropolitan+statistical+area/micropolitan+statistical+area” or “workforce+investment+area” for “county” in the above example.   
-* View available here 
+* View available here [https://lehd.ces.census.gov/data/schema/latest/label_geography.csv]
