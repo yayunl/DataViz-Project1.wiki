@@ -5,8 +5,7 @@
 ### How to Use the API?
 
 **Single Series**
-Use this signature to retrieve data for a single time series for the past three years. Be sure to include the specific series ID at the end of the URL. Parameters are optional.:
-
+Use this signature to retrieve data for a single time series for the past three years. Be sure to include the specific series ID at the end of the URL. Parameters are optional.:  
 HTTP Type:	GET
 URL (JSON):	https://api.bls.gov/publicAPI/v2/timeseries/data/
 URL for Excel output:	https://api.bls.gov/publicAPI/v2/timeseries/data/.xlsx
