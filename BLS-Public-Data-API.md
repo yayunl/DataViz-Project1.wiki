@@ -23,7 +23,7 @@ Use this signature to retrieve data for a single time series for the past three 
 `LAUCN040010000000005`
 
 
-**Multiple Series**
+**Multiple Series**    
 Use this signature to retrieve data for more than one timeseries for the past three years. Registered users can include up to 50 series IDs, each separated with a comma, in the body of a request.   
 
 `HTTP Type:	POST`   
