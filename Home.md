@@ -1,28 +1,26 @@
 Welcome to the DataViz-Project1 wiki!
 
-**Project Title**: How Texas Compares to the Nation in Nutrition, Physical Activity, and Obesity
+**Project Title**: Drug mortality and socio-economic conditions in Connecticut
 
-**Project Description**: We are looking to analyze responses to the Behavior Risk Factor Surveillance System (BRFS) for the US and see how Texas compares to the nation.
+**Project Description**: We are looking to analyze how drug use among different demographics impact mortality rates in Connecticut
 
 **Research Questions to Answer**:
 Is there a relationship between: 
- - obesity and income
- - obesity and physical activity
- - obesity and ages
- - obesity and education
- - physical activity and income
- - physical activity and ages
- - physical activity and education
- - nutrition and income
- - geo-location and physical activity
- - nutrition and physical activity
- - nutrition and education
- - nutrition and obesity
+ - drug-induced mortality rates and income
+ - drug-induced mortality rates and age 
+ - drug-induced mortality rates and education
+ - drug-induced mortality rates and gender
+ - drug-induced mortality rates and geo-location (counties)
+ - drug-induced mortality rates and unemployment
+ - drug-induced mortality rates and barriers to medical treatment 
+
+
 
 **Data Source Links**: 
-- https://catalog.data.gov/dataset/nutrition-physical-activity-and-obesity-behavioral-risk-factor-surveillance-system-f645f
-- https://www.cdc.gov/brfss/
+- 
 - Drug overdose related deaths in Connecticut. https://catalog.data.gov/dataset/accidental-drug-related-deaths-january-2012-sept-2015
+- https://en.wikipedia.org/wiki/List_of_counties_in_Connecticut
+- https://www.census.gov/content/dam/Census/data/developers/api-user-guide/api-guide.pdf
 
 **Team Members**:
 * Aaron Liu - Git Hub
