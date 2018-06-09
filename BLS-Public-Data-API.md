@@ -1,6 +1,6 @@
 # BLS Public Data API
 
-[Quarterly Census of Employment and Wages](https://data.bls.gov/cgi-bin/surveymost)
+https://censusreporter.org/profiles/35000US72850-danbury-ct-metropolitan-necta/   
 
 ### Quick view of the local area unemployment stats   
 [Output](https://data.bls.gov/cgi-bin/surveymost)   
