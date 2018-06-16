@@ -24,7 +24,7 @@ Is there a relationship between:
 - http://www.portal.ct.gov/-/media/Departments-and-Agencies/DPH/hisr/PDF/DrugOverdoseReport2004pdf.pdf?la=en
 
 **Team Members**:
-* Aaron Liu - Git Hub
-* Alisha Pandhi - TBD
-* Monica James - TBD
-* Sandhya Govindaraju - TBD 
+* Aaron Liu - Git Hub, Data Collection and Cleanup, Unemployment data correlation
+* Alisha Pandhi - Pharmacy data collection, cleanup and map display
+* Monica James - County census data collection, age/time visualization, drug breakdown
+* Sandhya Govindaraju - County maps, age/sex/gender demographic statistics, time-mortality correlation.
